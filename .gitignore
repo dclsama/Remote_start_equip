@@ -1,0 +1,19 @@
+# Build output
+build/
+*.bin
+*.elf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Secrets (keep your actual credentials out of git)
+# If you hardcode WiFi credentials locally, use:
+#   git update-index --assume-unchanged esp8266/power_button/power_button.ino
